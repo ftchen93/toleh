@@ -8,6 +8,10 @@ Everything happens on your Mac. The app isn't allowed to use the internet at all
 
 *Toleh* is Malay for turning your head to look.
 
+https://github.com/user-attachments/assets/fe9c5253-34d8-4b29-8731-b5c0f821409f
+
+*The intro: 38 seconds, better with the sound on. The draft in the middle is a real one, made by Toleh out of four still panoramas. Also in [full quality](https://github.com/ftchen93/toleh/releases/download/v1.3/Toleh-film.mp4) (57 MB).*
+
 ![Toleh with a draft that starts as a tiny planet](docs/toleh.jpg)
 
 ## What it does by itself
@@ -130,6 +134,7 @@ Please keep footage and your own songs out of this folder. `.gitignore` leaves t
 - **The model that finds beats** is the small version of Beat This! by Francesco Foscarin, Jan Schlüter and Gerhard Widmer (ISMIR 2024), under the [MIT licence](TolehKit/Sources/TolehMedia/Resources/Beats.txt).
 - **How the camera's files are built** was worked out by [telemetry-parser](https://github.com/AdrianEddy/telemetry-parser) and [video-types](https://crates.io/crates/video-types) (both MIT or Apache 2.0). The code here was written from scratch.
 - **The pictures** show two still panoramas in the public domain (CC0): [Flamingo Pan](https://commons.wikimedia.org/wiki/File:Flamingo_pan_%E2%80%93_Panorama_%28Dimitrios_Savva_and_Jarod_Guest_via_Poly_Haven%29.jpg) by Dimitrios Savva and Jarod Guest, and [Gloucester Cathedral cloister](https://commons.wikimedia.org/wiki/File:Gloucester_Cathedral_cloister,_spherical_panorama,_November_2026.jpg).
+- **The intro** shows four panoramas from [Poly Haven](https://polyhaven.com/license), all CC0: [Shanghai Bund](https://polyhaven.com/a/shanghai_bund), [Cape Hill](https://polyhaven.com/a/cape_hill), [Rainforest Trail](https://polyhaven.com/a/rainforest_trail) and [The Sky Is On Fire](https://polyhaven.com/a/the_sky_is_on_fire). The song is *Trip Up North* by Bryan Teoh, one of those that come with the app.
 
 The code, the tests and this page were written with Claude, an AI by Anthropic. A person decides what the app should do and tries it on real footage.
 
