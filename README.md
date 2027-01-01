@@ -33,16 +33,24 @@ Everything happens on your Mac. The app isn't allowed to use the internet at all
 
 Your footage and your songs stay where they are and are never changed. Everything can be undone.
 
+## Get it
+
+1. Download **Toleh-1.3.dmg** from the [latest release](https://github.com/ftchen93/toleh/releases/latest), open it, and drag Toleh into Applications.
+2. Open Toleh. Your Mac will block it the first time, because the app hasn't been checked by Apple. That needs a paid developer account, which this project doesn't have.
+3. Go to **System Settings › Privacy & Security**, scroll down, and click **Open Anyway**. You only do this once.
+
+If you'd rather not trust a download, [build it yourself](#build-it) from the code here.
+
 ## What you need
 
 - A Mac with **macOS 15** or later.
 - **Footage**: `.insv` files straight from an Insta360 X-series camera, or any 360 video that's twice as wide as it's high (MP4 or MOV).
-- **Xcode 26** or later, free from the App Store, to build the app. You don't need a paid developer account.
+- Only if you build it yourself: **Xcode 26** or later, free from the App Store. You don't need a paid developer account.
 
 | | |
 |---|---|
 | Tried | Insta360 X5 and X6 files; a Mac with an M2 Pro, macOS 26 and Xcode 26.6 |
-| Should work, never tried | Insta360 X3 and X4 files (same format); Macs with an Intel processor; other versions of Xcode 26 |
+| Should work, never tried | Insta360 X3 and X4 files (same format); Macs with an Intel processor; the download on any Mac but the one it was made on; other versions of Xcode 26 |
 | Not there | Subtitles, saving the stitched 360 video, an iPhone version |
 
 ## Build it
@@ -55,7 +63,7 @@ scripts/build_mac.sh
 
 A minute or two later the app is at `dist/Toleh.app`. Drag it into Applications. Or open `Toleh.xcodeproj` in Xcode and press Run.
 
-An app you build yourself opens like any other. If you give it to somebody else, their Mac will block it the first time, because Apple hasn't checked it. They can allow it in System Settings › Privacy & Security.
+An app you build yourself opens like any other, without the warning.
 
 ## Use it
 
@@ -122,5 +130,7 @@ Please keep footage and your own songs out of this folder. `.gitignore` leaves t
 - **The model that finds beats** is the small version of Beat This! by Francesco Foscarin, Jan Schlüter and Gerhard Widmer (ISMIR 2024), under the [MIT licence](TolehKit/Sources/TolehMedia/Resources/Beats.txt).
 - **How the camera's files are built** was worked out by [telemetry-parser](https://github.com/AdrianEddy/telemetry-parser) and [video-types](https://crates.io/crates/video-types) (both MIT or Apache 2.0). The code here was written from scratch.
 - **The pictures** show two still panoramas in the public domain (CC0): [Flamingo Pan](https://commons.wikimedia.org/wiki/File:Flamingo_pan_%E2%80%93_Panorama_%28Dimitrios_Savva_and_Jarod_Guest_via_Poly_Haven%29.jpg) by Dimitrios Savva and Jarod Guest, and [Gloucester Cathedral cloister](https://commons.wikimedia.org/wiki/File:Gloucester_Cathedral_cloister,_spherical_panorama,_November_2026.jpg).
+
+The code, the tests and this page were written with Claude, an AI by Anthropic. A person decides what the app should do and tries it on real footage.
 
 Toleh is a personal project, shared as it is. It isn't made or supported by Insta360. Insta360 is a trademark of its owner.
