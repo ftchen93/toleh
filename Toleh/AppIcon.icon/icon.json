@@ -1,0 +1,105 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "srgb:0.29020,0.12157,0.87843,1.00000",
+          "srgb:0.07059,0.01961,0.36863,1.00000"
+        ]
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "srgb:0.17255,0.07451,0.56471,1.00000",
+          "srgb:0.03922,0.01176,0.18824,1.00000"
+        ]
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Near eye",
+      "layers": [
+        {
+          "glass": false,
+          "image-name": "Near play.svg",
+          "name": "Near play"
+        },
+        {
+          "glass": true,
+          "image-name": "Near lens.svg",
+          "name": "Near lens"
+        },
+        {
+          "glass": true,
+          "image-name": "Near eye.svg",
+          "name": "Near eye"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Far eye",
+      "layers": [
+        {
+          "glass": false,
+          "image-name": "Far play.svg",
+          "name": "Far play"
+        },
+        {
+          "glass": true,
+          "image-name": "Far lens.svg",
+          "name": "Far lens"
+        },
+        {
+          "glass": true,
+          "image-name": "Far eye.svg",
+          "name": "Far eye"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Head",
+      "layers": [
+        {
+          "glass": true,
+          "image-name": "Head.svg",
+          "name": "Head"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.45
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}

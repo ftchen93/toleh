@@ -1,0 +1,23 @@
+.DS_Store
+build/
+dist/
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Footage and finished videos are huge and often private, and most songs belong to somebody. None of them go in here.
+*.insv
+*.lrv
+*.insp
+*.mp4
+*.mov
+*.mp3
+*.m4a
+*.wav
+*.aif
+*.aiff
+*.flac
+# Except the songs that come with the app. They are in the public domain (CC0): see About.txt in their folder.
+!TolehKit/Sources/TolehMedia/Resources/Songs/*.m4a

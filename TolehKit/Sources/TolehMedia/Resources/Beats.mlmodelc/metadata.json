@@ -1,0 +1,82 @@
+[
+  {
+    "shortDescription" : "Where the beats of a song are, and which of them start a bar.",
+    "metadataOutputVersion" : "3.0",
+    "outputSchema" : [
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float32",
+        "formattedType" : "MultiArray (Float32 1 × 1500 × 2)",
+        "shortDescription" : "",
+        "shape" : "[1, 1500, 2]",
+        "name" : "beats",
+        "type" : "MultiArray"
+      }
+    ],
+    "version" : "small0",
+    "modelParameters" : [
+
+    ],
+    "author" : "Francesco Foscarin, Jan Schlüter, Gerhard Widmer (Beat This!, ISMIR 2024)",
+    "specificationVersion" : 9,
+    "storagePrecision" : "Float32",
+    "license" : "MIT, Copyright (c) 2024 Institute of Computational Perception, JKU Linz, Austria",
+    "mlProgramOperationTypeHistogram" : {
+      "Ios18.linear" : 62,
+      "Ios18.batchNorm" : 1,
+      "Ios18.conv" : 4,
+      "Ios18.scaledDotProductAttention" : 12,
+      "Ios18.gelu" : 16,
+      "Stack" : 25,
+      "Ios18.sigmoid" : 12,
+      "Ios18.add" : 49,
+      "Ios18.realDiv" : 25,
+      "Ios18.sliceByIndex" : 48,
+      "Ios18.maximum" : 25,
+      "Tile" : 25,
+      "Ios18.transpose" : 48,
+      "Ios16.reduceL2Norm" : 25,
+      "Ios18.reshape" : 98,
+      "Split" : 13,
+      "Ios18.squeeze" : 38,
+      "Ios18.mul" : 134
+    },
+    "computePrecision" : "Mixed (Float32, Int32)",
+    "stateSchema" : [
+
+    ],
+    "isUpdatable" : "0",
+    "availability" : {
+      "macOS" : "15.0",
+      "tvOS" : "18.0",
+      "visionOS" : "2.0",
+      "watchOS" : "11.0",
+      "iOS" : "18.0",
+      "macCatalyst" : "18.0"
+    },
+    "modelType" : {
+      "name" : "MLModelType_mlProgram"
+    },
+    "inputSchema" : [
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float32",
+        "formattedType" : "MultiArray (Float32 1 × 1500 × 128)",
+        "shortDescription" : "",
+        "shape" : "[1, 1500, 128]",
+        "name" : "spectrogram",
+        "type" : "MultiArray"
+      }
+    ],
+    "userDefinedMetadata" : {
+      "com.github.apple.coremltools.conversion_date" : "2026-12-27",
+      "com.github.apple.coremltools.source" : "torch==2.7.0",
+      "com.github.apple.coremltools.version" : "9.0",
+      "com.github.apple.coremltools.source_dialect" : "TorchScript"
+    },
+    "generatedClassName" : "Beats",
+    "method" : "predict"
+  }
+]
